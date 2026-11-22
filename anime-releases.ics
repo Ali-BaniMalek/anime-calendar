@@ -520,11 +520,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mal60601-ep9@ali-anime-calendar
 DTSTAMP:20261122T000000Z
-DTSTART:20261122T150000Z
-DTEND:20261122T150500Z
+DTSTART:20261122T150128Z
+DTEND:20261122T150628Z
 SUMMARY:Tensei Kizoku\, Kantei Skill de Nariagaru - Season 3 - Episode 09
-DESCRIPTION:Uploader: SubsPlease (file 33)\nUsually out 19:00-19:05 UAE tim
- e\, from recent Nyaa post times\nMAL: https://myanimelist.net/anime/60601
+DESCRIPTION:Uploader: SubsPlease (file 33)\nReleased Sun 22 Nov 19:01 UAE t
+ ime\nMAL: https://myanimelist.net/anime/60601
 URL:https://myanimelist.net/anime/60601
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -669,13 +669,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mal64340-ep9@ali-anime-calendar
 DTSTAMP:20261122T000000Z
-DTSTART:20261122T143000Z
-DTEND:20261122T144000Z
+DTSTART:20261122T143455Z
+DTEND:20261122T144455Z
 SUMMARY:Overgeared - Episode 09
-DESCRIPTION:Uploader: SubsPlease (file 09)\nUsually out 18:30-18:40 UAE tim
- e\, from recent Nyaa post times\nKorean original\, so it keeps its English
-  title (like Solo Leveling and Tomb Raider King). SubsPlease files it as '
- Tempal - Item no Chikara'.\nMAL: https://myanimelist.net/anime/64340
+DESCRIPTION:Uploader: SubsPlease (file 09)\nReleased Sun 22 Nov 18:34 UAE t
+ ime\nKorean original\, so it keeps its English title (like Solo Leveling a
+ nd Tomb Raider King). SubsPlease files it as 'Tempal - Item no Chikara'.\n
+ MAL: https://myanimelist.net/anime/64340
 URL:https://myanimelist.net/anime/64340
 TRANSP:TRANSPARENT
 END:VEVENT
