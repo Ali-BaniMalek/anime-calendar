@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-11-21",
+  "updated": "2026-11-22",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -241,8 +241,8 @@
       "uploader": "Erai-raws",
       "nyaa_query": "Erai-raws Ao no Hako Season 2 1080p AVC",
       "total_episodes": 12,
-      "window": "08:10-08:25",
-      "duration_minutes": 15,
+      "window": "08:10-09:30",
+      "duration_minutes": 80,
       "note": "Netflix. Sunday ~08:10-08:25 UTC since episode 3; no episode on 1 Nov.",
       "released": {
         "1": "2026-10-04T21:29:08Z",
@@ -250,11 +250,12 @@
         "3": "2026-10-18T08:11:15Z",
         "4": "2026-10-25T08:10:11Z",
         "5": "2026-11-08T08:24:17Z",
-        "6": "2026-11-15T15:12:58Z"
+        "6": "2026-11-15T15:12:58Z",
+        "7": "2026-11-22T09:28:27Z"
       },
       "slot": {
-        "episode": 7,
-        "utc": "2026-11-22T08:10:00Z"
+        "episode": 8,
+        "utc": "2026-11-29T08:10:00Z"
       },
       "skip": [
         "2026-11-01"
@@ -331,11 +332,12 @@
         "3": "2026-10-25T08:51:44Z",
         "4": "2026-11-01T11:23:58Z",
         "5": "2026-11-08T08:40:25Z",
-        "6": "2026-11-15T15:33:33Z"
+        "6": "2026-11-15T15:33:33Z",
+        "7": "2026-11-22T09:39:16Z"
       },
       "slot": {
-        "episode": 7,
-        "utc": "2026-11-22T08:40:00Z"
+        "episode": 8,
+        "utc": "2026-11-29T08:40:00Z"
       },
       "file_offset": 0,
       "release_name": "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
