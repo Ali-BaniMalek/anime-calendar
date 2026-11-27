@@ -13,7 +13,7 @@ BEGIN:VEVENT
 UID:mal61987-ep1@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261002T161630Z
-DTEND:20261002T165130Z
+DTEND:20261002T163630Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 01
 DESCRIPTION:Uploader: SubsPlease (file 49)\nReleased Fri 02 Oct 20:16 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:mal61987-ep2@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261009T150152Z
-DTEND:20261009T153652Z
+DTEND:20261009T152152Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 02
 DESCRIPTION:Uploader: SubsPlease (file 50)\nReleased Fri 09 Oct 19:01 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -35,7 +35,7 @@ BEGIN:VEVENT
 UID:mal61987-ep3@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261016T150150Z
-DTEND:20261016T153650Z
+DTEND:20261016T152150Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 03
 DESCRIPTION:Uploader: SubsPlease (file 51)\nReleased Fri 16 Oct 19:01 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 UID:mal61987-ep4@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261023T150157Z
-DTEND:20261023T153657Z
+DTEND:20261023T152157Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 04
 DESCRIPTION:Uploader: SubsPlease (file 52)\nReleased Fri 23 Oct 19:01 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 UID:mal61987-ep5@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261030T154351Z
-DTEND:20261030T161851Z
+DTEND:20261030T160351Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 05
 DESCRIPTION:Uploader: SubsPlease (file 53)\nReleased Fri 30 Oct 19:43 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 UID:mal61987-ep6@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261106T153351Z
-DTEND:20261106T160851Z
+DTEND:20261106T155351Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 06
 DESCRIPTION:Uploader: SubsPlease (file 54)\nReleased Fri 06 Nov 19:33 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 UID:mal61987-ep7@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261113T150151Z
-DTEND:20261113T153651Z
+DTEND:20261113T152151Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 07
 DESCRIPTION:Uploader: SubsPlease (file 55)\nReleased Fri 13 Nov 19:01 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -90,7 +90,7 @@ BEGIN:VEVENT
 UID:mal61987-ep8@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261120T151308Z
-DTEND:20261120T154808Z
+DTEND:20261120T153308Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 08
 DESCRIPTION:Uploader: SubsPlease (file 56)\nReleased Fri 20 Nov 19:13 UAE t
  ime\nMAL: https://myanimelist.net/anime/61987
@@ -100,11 +100,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mal61987-ep9@ali-anime-calendar
 DTSTAMP:20261127T000000Z
-DTSTART:20261127T150000Z
-DTEND:20261127T153500Z
+DTSTART:20261127T151704Z
+DTEND:20261127T153704Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 09
-DESCRIPTION:Uploader: SubsPlease (file 57)\nUsually out 19:00-19:35 UAE tim
- e\, from recent Nyaa post times\nMAL: https://myanimelist.net/anime/61987
+DESCRIPTION:Uploader: SubsPlease (file 57)\nReleased Fri 27 Nov 19:17 UAE t
+ ime\nMAL: https://myanimelist.net/anime/61987
 URL:https://myanimelist.net/anime/61987
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -112,9 +112,9 @@ BEGIN:VEVENT
 UID:mal61987-ep10@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261204T150000Z
-DTEND:20261204T153500Z
+DTEND:20261204T152000Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 10
-DESCRIPTION:Uploader: SubsPlease (file 58)\nUsually out 19:00-19:35 UAE tim
+DESCRIPTION:Uploader: SubsPlease (file 58)\nUsually out 19:00-19:20 UAE tim
  e\, from recent Nyaa post times\nMAL: https://myanimelist.net/anime/61987
 URL:https://myanimelist.net/anime/61987
 TRANSP:TRANSPARENT
@@ -123,9 +123,9 @@ BEGIN:VEVENT
 UID:mal61987-ep11@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261211T150000Z
-DTEND:20261211T153500Z
+DTEND:20261211T152000Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 11
-DESCRIPTION:Uploader: SubsPlease (file 59)\nUsually out 19:00-19:35 UAE tim
+DESCRIPTION:Uploader: SubsPlease (file 59)\nUsually out 19:00-19:20 UAE tim
  e\, from recent Nyaa post times\nMAL: https://myanimelist.net/anime/61987
 URL:https://myanimelist.net/anime/61987
 TRANSP:TRANSPARENT
@@ -134,9 +134,9 @@ BEGIN:VEVENT
 UID:mal61987-ep12@ali-anime-calendar
 DTSTAMP:20261127T000000Z
 DTSTART:20261218T150000Z
-DTEND:20261218T153500Z
+DTEND:20261218T152000Z
 SUMMARY:Kusuriya no Hitorigoto - Season 3 - Episode 12 (Final)
-DESCRIPTION:Uploader: SubsPlease (file 60)\nUsually out 19:00-19:35 UAE tim
+DESCRIPTION:Uploader: SubsPlease (file 60)\nUsually out 19:00-19:20 UAE tim
  e\, from recent Nyaa post times\nMAL: https://myanimelist.net/anime/61987
 URL:https://myanimelist.net/anime/61987
 TRANSP:TRANSPARENT
@@ -1846,11 +1846,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mal63293-ep8@ali-anime-calendar
 DTSTAMP:20261127T000000Z
-DTSTART:20261127T160000Z
-DTEND:20261127T160500Z
+DTSTART:20261127T160203Z
+DTEND:20261127T160703Z
 SUMMARY:Hotaru no Yomeiri - Episode 08
-DESCRIPTION:Uploader: SubsPlease (file 08)\nUsually out 20:00-20:05 UAE tim
- e\, from recent Nyaa post times\nMAL: https://myanimelist.net/anime/63293
+DESCRIPTION:Uploader: SubsPlease (file 08)\nReleased Fri 27 Nov 20:02 UAE t
+ ime\nMAL: https://myanimelist.net/anime/63293
 URL:https://myanimelist.net/anime/63293
 TRANSP:TRANSPARENT
 END:VEVENT
