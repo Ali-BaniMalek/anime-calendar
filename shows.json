@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -188,11 +188,12 @@
         "5": "2026-11-02T12:32:10Z",
         "6": "2026-11-09T12:32:08Z",
         "7": "2026-11-16T12:32:09Z",
-        "8": "2026-11-23T12:31:46Z"
+        "8": "2026-11-23T12:31:46Z",
+        "9": "2026-11-30T12:32:07Z"
       },
       "slot": {
-        "episode": 9,
-        "utc": "2026-11-30T12:30:00Z"
+        "episode": 10,
+        "utc": "2026-12-07T12:30:00Z"
       },
       "release_name": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu."
     },
