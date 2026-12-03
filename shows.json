@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -295,11 +295,12 @@
         "6": "2026-11-05T15:41:24Z",
         "7": "2026-11-12T15:56:41Z",
         "8": "2026-11-19T16:31:13Z",
-        "9": "2026-11-26T15:48:45Z"
+        "9": "2026-11-26T15:48:45Z",
+        "10": "2026-12-03T15:54:00Z"
       },
       "slot": {
-        "episode": 10,
-        "utc": "2026-12-03T15:45:00Z"
+        "episode": 11,
+        "utc": "2026-12-10T15:45:00Z"
       },
       "release_name": "Koori no Jouheki 2nd Season"
     },
