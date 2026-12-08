@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -222,11 +222,12 @@
         "5": "2026-11-10T16:32:09Z",
         "6": "2026-11-17T16:31:27Z",
         "7": "2026-11-24T16:32:06Z",
-        "8": "2026-12-01T16:31:35Z"
+        "8": "2026-12-01T16:31:35Z",
+        "9": "2026-12-08T16:31:59Z"
       },
       "slot": {
-        "episode": 9,
-        "utc": "2026-12-08T16:30:00Z"
+        "episode": 10,
+        "utc": "2026-12-15T16:30:00Z"
       },
       "note": "SubsPlease numbers Part 2 on from Part 1 (file 14 = Part 2 episode 1).",
       "file_offset": 13,
