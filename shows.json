@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -81,11 +81,12 @@
         "7": "2026-11-11T15:32:43Z",
         "8": "2026-11-18T15:33:48Z",
         "9": "2026-11-25T15:33:50Z",
-        "10": "2026-12-02T15:35:15Z"
+        "10": "2026-12-02T15:35:15Z",
+        "11": "2026-12-09T15:34:34Z"
       },
       "slot": {
-        "episode": 11,
-        "utc": "2026-12-09T15:30:00Z"
+        "episode": 12,
+        "utc": "2026-12-16T15:30:00Z"
       },
       "release_name": "Tensei Shitara Ken Deshita S2"
     },
