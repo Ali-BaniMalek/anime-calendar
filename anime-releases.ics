@@ -1310,7 +1310,7 @@ BEGIN:VEVENT
 UID:mal64534-ep1@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261002T014020Z
-DTEND:20261002T023020Z
+DTEND:20261002T015520Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 01
 DESCRIPTION:Uploader: Erai-raws (file 01)\nReleased Fri 02 Oct 05:40 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1322,7 +1322,7 @@ BEGIN:VEVENT
 UID:mal64534-ep2@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261008T170359Z
-DTEND:20261008T175359Z
+DTEND:20261008T171859Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 02
 DESCRIPTION:Uploader: Erai-raws (file 02)\nReleased Thu 08 Oct 21:03 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1334,7 +1334,7 @@ BEGIN:VEVENT
 UID:mal64534-ep3@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261015T154018Z
-DTEND:20261015T163018Z
+DTEND:20261015T155518Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 03
 DESCRIPTION:Uploader: Erai-raws (file 03)\nReleased Thu 15 Oct 19:40 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1346,7 +1346,7 @@ BEGIN:VEVENT
 UID:mal64534-ep4@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261022T204844Z
-DTEND:20261022T213844Z
+DTEND:20261022T210344Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 04
 DESCRIPTION:Uploader: Erai-raws (file 04)\nReleased Fri 23 Oct 00:48 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1358,7 +1358,7 @@ BEGIN:VEVENT
 UID:mal64534-ep5@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261029T174258Z
-DTEND:20261029T183258Z
+DTEND:20261029T175758Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 05
 DESCRIPTION:Uploader: Erai-raws (file 05)\nReleased Thu 29 Oct 21:42 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1370,7 +1370,7 @@ BEGIN:VEVENT
 UID:mal64534-ep6@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261105T154124Z
-DTEND:20261105T163124Z
+DTEND:20261105T155624Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 06
 DESCRIPTION:Uploader: Erai-raws (file 06)\nReleased Thu 05 Nov 19:41 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1382,7 +1382,7 @@ BEGIN:VEVENT
 UID:mal64534-ep7@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261112T155641Z
-DTEND:20261112T164641Z
+DTEND:20261112T161141Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 07
 DESCRIPTION:Uploader: Erai-raws (file 07)\nReleased Thu 12 Nov 19:56 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1394,7 +1394,7 @@ BEGIN:VEVENT
 UID:mal64534-ep8@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261119T163113Z
-DTEND:20261119T172113Z
+DTEND:20261119T164613Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 08
 DESCRIPTION:Uploader: Erai-raws (file 08)\nReleased Thu 19 Nov 20:31 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1406,7 +1406,7 @@ BEGIN:VEVENT
 UID:mal64534-ep9@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261126T154845Z
-DTEND:20261126T163845Z
+DTEND:20261126T160345Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 09
 DESCRIPTION:Uploader: Erai-raws (file 09)\nReleased Thu 26 Nov 19:48 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1418,7 +1418,7 @@ BEGIN:VEVENT
 UID:mal64534-ep10@ali-anime-calendar
 DTSTAMP:20261210T000000Z
 DTSTART:20261203T155400Z
-DTEND:20261203T164400Z
+DTEND:20261203T160900Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 10
 DESCRIPTION:Uploader: Erai-raws (file 10)\nReleased Thu 03 Dec 19:54 UAE ti
  me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
@@ -1429,23 +1429,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mal64534-ep11@ali-anime-calendar
 DTSTAMP:20261210T000000Z
-DTSTART:20261210T154500Z
-DTEND:20261210T163500Z
+DTSTART:20261210T154343Z
+DTEND:20261210T155843Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 11
-DESCRIPTION:Uploader: Erai-raws (file 11)\nUsually out 19:45-20:35 UAE time
- \, from recent Nyaa post times\nNetflix. Erai-raws usually posts 15:40-17:
- 45 UTC\; episode 4 came late\, at 20:48.\nMAL: https://myanimelist.net/ani
- me/64534
+DESCRIPTION:Uploader: Erai-raws (file 11)\nReleased Thu 10 Dec 19:43 UAE ti
+ me\nNetflix. Erai-raws usually posts 15:40-17:45 UTC\; episode 4 came late
+ \, at 20:48.\nMAL: https://myanimelist.net/anime/64534
 URL:https://myanimelist.net/anime/64534
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mal64534-ep12@ali-anime-calendar
 DTSTAMP:20261210T000000Z
-DTSTART:20261217T154500Z
-DTEND:20261217T163500Z
+DTSTART:20261217T154000Z
+DTEND:20261217T155500Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 12
-DESCRIPTION:Uploader: Erai-raws (file 12)\nUsually out 19:45-20:35 UAE time
+DESCRIPTION:Uploader: Erai-raws (file 12)\nUsually out 19:40-19:55 UAE time
  \, from recent Nyaa post times\nNetflix. Erai-raws usually posts 15:40-17:
  45 UTC\; episode 4 came late\, at 20:48.\nMAL: https://myanimelist.net/ani
  me/64534
@@ -1455,10 +1454,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mal64534-ep13@ali-anime-calendar
 DTSTAMP:20261210T000000Z
-DTSTART:20261224T154500Z
-DTEND:20261224T163500Z
+DTSTART:20261224T154000Z
+DTEND:20261224T155500Z
 SUMMARY:Koori no Jouheki - Season 2 - Episode 13 (Final)
-DESCRIPTION:Uploader: Erai-raws (file 13)\nUsually out 19:45-20:35 UAE time
+DESCRIPTION:Uploader: Erai-raws (file 13)\nUsually out 19:40-19:55 UAE time
  \, from recent Nyaa post times\nNetflix. Erai-raws usually posts 15:40-17:
  45 UTC\; episode 4 came late\, at 20:48.\nMAL: https://myanimelist.net/ani
  me/64534
