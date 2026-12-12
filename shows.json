@@ -42,7 +42,7 @@
       "nyaa_query": "[SubsPlease] Black Clover 1080p",
       "file_offset": 170,
       "total_episodes": null,
-      "horizon": 13,
+      "horizon": 14,
       "window": "15:00-16:10",
       "duration_minutes": 70,
       "released": {
@@ -55,11 +55,12 @@
         "7": "2026-11-14T15:04:07Z",
         "8": "2026-11-21T15:04:42Z",
         "9": "2026-11-28T15:04:18Z",
-        "10": "2026-12-05T16:09:17Z"
+        "10": "2026-12-05T16:09:17Z",
+        "11": "2026-12-12T15:03:23Z"
       },
       "slot": {
-        "episode": 11,
-        "utc": "2026-12-12T15:00:00Z"
+        "episode": 12,
+        "utc": "2026-12-19T15:00:00Z"
       },
       "release_name": "Black Clover"
     },
@@ -156,8 +157,7 @@
       "uploader": "SubsPlease",
       "nyaa_query": "[SubsPlease] Yasei no Last Boss 1080p",
       "file_offset": 12,
-      "total_episodes": null,
-      "horizon": 14,
+      "total_episodes": 12,
       "window": "13:30-13:35",
       "duration_minutes": 5,
       "released": {
@@ -171,7 +171,8 @@
         "8": "2026-11-14T13:32:05Z",
         "9": "2026-11-21T13:32:00Z",
         "10": "2026-11-28T13:32:04Z",
-        "11": "2026-12-05T13:31:31Z"
+        "11": "2026-12-05T13:31:31Z",
+        "12": "2026-12-12T13:31:44Z"
       },
       "slot": {
         "episode": 12,
@@ -322,9 +323,9 @@
       "uploader": "Erai-raws",
       "nyaa_query": "Erai-raws Ranma 3rd Season 1080p AVC",
       "total_episodes": null,
-      "horizon": 13,
-      "window": "17:00-17:15",
-      "duration_minutes": 15,
+      "horizon": 14,
+      "window": "17:00-17:25",
+      "duration_minutes": 25,
       "note": "Netflix. Erai-raws usually posts 17:05-19:00 UTC; episode 4 came late, at 21:36.",
       "released": {
         "1": "2026-10-03T17:14:09Z",
@@ -336,11 +337,12 @@
         "7": "2026-11-14T17:06:03Z",
         "8": "2026-11-21T17:10:19Z",
         "9": "2026-11-28T17:03:14Z",
-        "10": "2026-12-05T17:03:30Z"
+        "10": "2026-12-05T17:03:30Z",
+        "11": "2026-12-12T17:22:33Z"
       },
       "slot": {
-        "episode": 11,
-        "utc": "2026-12-12T17:00:00Z"
+        "episode": 12,
+        "utc": "2026-12-19T17:00:00Z"
       },
       "release_name": "Ranma 1/2 (2024) 3rd Season"
     },
