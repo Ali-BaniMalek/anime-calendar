@@ -461,17 +461,15 @@
       "mal_id": 63139,
       "uploader": "Erai-raws",
       "nyaa_query": "Erai-raws Sakamoto Days 2nd Season 1080p AVC",
-      "pending": true,
-      "pending_note": "MAL: January 2027, day not announced. Netflix, so Erai-raws 1080p NF WEB-DL AVC. Release name is a guess from how Erai-raws names other sequels; confirm when episode 1 posts. Slot is a placeholder: Part 2 came on Mondays 20:00-20:10 UAE time.",
       "total_episodes": null,
       "horizon": 12,
-      "window": "16:00-16:10",
-      "duration_minutes": 10,
-      "note": "Netflix. Erai-raws 1080p NF WEB-DL AVC. For Part 2 Erai-raws re-posted every episode as a REPACK a week later.",
+      "window": "15:00-17:00",
+      "duration_minutes": 120,
+      "note": "Netflix. Erai-raws 1080p NF WEB-DL AVC. For Part 2 Erai-raws re-posted every episode as a REPACK a week later. Premieres Tue 19 Jan 2027 00:00 JST (MAL), so Mon 18 Jan in UAE time. Release name is a guess from how Erai-raws names other sequels; confirm when episode 1 posts.",
       "released": {},
       "slot": {
         "episode": 1,
-        "utc": "2027-01-11T16:00:00Z"
+        "utc": "2027-01-18T15:00:00Z"
       }
     },
     {
@@ -480,18 +478,17 @@
       "mal_id": 65032,
       "uploader": "SubsPlease",
       "nyaa_query": "[SubsPlease] Futsutsuka na Akujo dewa Gozaimasu ga 1080p",
-      "pending": true,
-      "pending_note": "MAL: January 2027, day not announced. SubsPlease carried Part 1 (files 01-11, Sundays 19:47 UAE time). If SubsPlease numbers Part 2 on from Part 1 (file 12 = episode 1), keep file_offset 11; if it restarts at 01 or adds 'S2', set file_offset to 0 and fix nyaa_query.",
       "file_offset": 11,
       "total_episodes": null,
       "horizon": 12,
-      "window": "15:45-15:50",
-      "duration_minutes": 5,
+      "window": "14:45-16:45",
+      "duration_minutes": 120,
       "released": {},
       "slot": {
         "episode": 1,
-        "utc": "2027-01-10T15:45:00Z"
-      }
+        "utc": "2027-01-10T14:45:00Z"
+      },
+      "note": "Premieres Sun 10 Jan 2027, Sundays 23:45 JST (MAL). If SubsPlease numbers Part 2 on from Part 1 (file 12 = episode 1), keep file_offset 11; if it restarts at 01 or adds 'S2', set file_offset to 0 and fix nyaa_query."
     },
     {
       "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru - Season 2",
@@ -501,8 +498,7 @@
       "nyaa_query": "[SubsPlease] Sekai Saikou no Ansatsusha S2 1080p",
       "pending": true,
       "pending_note": "MAL: January 2027, day and streaming service not announced. SubsPlease carried season 1 in 2021 (Crunchyroll, Wednesdays 19:30 UAE time). Release name is a guess ('S2'); confirm when episode 1 posts. If it is not on SubsPlease, list the other uploaders for Ali.",
-      "total_episodes": null,
-      "horizon": 12,
+      "total_episodes": 12,
       "window": "15:30-15:35",
       "duration_minutes": 5,
       "released": {},
@@ -537,18 +533,17 @@
       "download_only": true,
       "uploader": "SubsPlease",
       "nyaa_query": "[SubsPlease] One-Punch Man S3 1080p",
-      "pending": true,
-      "pending_note": "Ali dropped Season 3 but wants this downloaded (13 Nov). MAL: January 2027, day and broadcast time not announced. SubsPlease carried Season 3 as 'One-Punch Man S3 - 01..12' (plus a 00 recap) on Sundays around 15:17 UTC. If Part 2 continues that numbering (file 13 = episode 1), keep file_offset 12; if it restarts at 01 or is renamed, set file_offset to 0 and fix nyaa_query. Slot is a placeholder.",
       "file_offset": 12,
       "total_episodes": null,
       "horizon": 13,
-      "window": "15:15-15:20",
-      "duration_minutes": 5,
+      "window": "14:00-16:00",
+      "duration_minutes": 120,
       "released": {},
       "slot": {
         "episode": 1,
-        "utc": "2027-01-10T15:15:00Z"
-      }
+        "utc": "2027-01-09T14:00:00Z"
+      },
+      "note": "Download only (Ali dropped Season 3 but wants this downloaded, 13 Nov). Premieres Sat 9 Jan 2027, Saturdays 23:00 JST (MAL). SubsPlease carried Season 3 as 'One-Punch Man S3 - 01..12'; file_offset 12 assumes Part 2 continues that numbering (file 13 = episode 1). If it restarts at 01 or is renamed, set file_offset 0 and fix nyaa_query."
     },
     {
       "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
@@ -572,17 +567,16 @@
       "mal_id": 62311,
       "uploader": "Erai-raws",
       "nyaa_query": "Erai-raws Kekkaishi no Ichirinka 1080p AVC",
-      "pending": true,
-      "pending_note": "Ali picked Watch on the Winter picks page (13 Nov). MAL: January 2027, day and broadcast time not announced. LiveChart links it to Netflix, so Erai-raws 1080p is the guess; if it turns out not to be Netflix, use SubsPlease. Confirm the release name when episode 1 posts. Slot is a placeholder.",
       "total_episodes": null,
       "horizon": 12,
-      "window": "15:00-17:00",
+      "window": "14:00-16:00",
       "duration_minutes": 120,
       "released": {},
       "slot": {
         "episode": 1,
-        "utc": "2027-01-11T15:00:00Z"
-      }
+        "utc": "2027-01-06T14:00:00Z"
+      },
+      "note": "Premieres Wed 6 Jan 2027, Wednesdays 23:00 JST (MAL). LiveChart links it to Netflix, so Erai-raws 1080p is the guess; if it turns out not to be Netflix, use SubsPlease. Confirm the release name when episode 1 posts."
     },
     {
       "title": "Mashle - Season 3",
