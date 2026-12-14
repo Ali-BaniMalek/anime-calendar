@@ -985,12 +985,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mal63409-ep11@ali-anime-calendar
 DTSTAMP:20261214T000000Z
-DTSTART:20261214T123000Z
-DTEND:20261214T123500Z
+DTSTART:20261214T123131Z
+DTEND:20261214T123631Z
 SUMMARY:Doumo\, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. - Epis
  ode 11
-DESCRIPTION:Uploader: SubsPlease (file 11)\nUsually out 16:30-16:35 UAE tim
- e\, from recent Nyaa post times\nMAL: https://myanimelist.net/anime/63409
+DESCRIPTION:Uploader: SubsPlease (file 11)\nReleased Mon 14 Dec 16:31 UAE t
+ ime\nMAL: https://myanimelist.net/anime/63409
 URL:https://myanimelist.net/anime/63409
 TRANSP:TRANSPARENT
 END:VEVENT
