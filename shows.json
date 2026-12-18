@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -13,8 +13,8 @@
       "nyaa_query": "[SubsPlease] Kusuriya no Hitorigoto 1080p",
       "file_offset": 48,
       "total_episodes": 12,
-      "window": "15:00-15:20",
-      "duration_minutes": 20,
+      "window": "15:00-15:05",
+      "duration_minutes": 5,
       "released": {
         "1": "2026-10-02T16:16:30Z",
         "2": "2026-10-09T15:01:52Z",
@@ -26,7 +26,8 @@
         "8": "2026-11-20T15:13:08Z",
         "9": "2026-11-27T15:17:04Z",
         "10": "2026-12-04T15:01:23Z",
-        "11": "2026-12-11T15:01:18Z"
+        "11": "2026-12-11T15:01:18Z",
+        "12": "2026-12-18T15:01:12Z"
       },
       "slot": {
         "episode": 12,
@@ -401,11 +402,12 @@
         "7": "2026-11-20T16:02:28Z",
         "8": "2026-11-27T16:02:03Z",
         "9": "2026-12-04T16:02:32Z",
-        "10": "2026-12-11T16:02:10Z"
+        "10": "2026-12-11T16:02:10Z",
+        "11": "2026-12-18T16:02:00Z"
       },
       "slot": {
-        "episode": 11,
-        "utc": "2026-12-18T16:00:00Z"
+        "episode": 12,
+        "utc": "2026-12-25T16:00:00Z"
       },
       "release_name": "Hotaru no Yomeiri"
     },
