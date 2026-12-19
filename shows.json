@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -43,9 +43,9 @@
       "nyaa_query": "[SubsPlease] Black Clover 1080p",
       "file_offset": 170,
       "total_episodes": null,
-      "horizon": 14,
-      "window": "15:00-16:10",
-      "duration_minutes": 70,
+      "horizon": 15,
+      "window": "15:00-17:05",
+      "duration_minutes": 125,
       "released": {
         "1": "2026-10-03T15:07:31Z",
         "2": "2026-10-10T15:04:11Z",
@@ -57,11 +57,12 @@
         "8": "2026-11-21T15:04:42Z",
         "9": "2026-11-28T15:04:18Z",
         "10": "2026-12-05T16:09:17Z",
-        "11": "2026-12-12T15:03:23Z"
+        "11": "2026-12-12T15:03:23Z",
+        "12": "2026-12-19T17:03:41Z"
       },
       "slot": {
-        "episode": 12,
-        "utc": "2026-12-19T15:00:00Z"
+        "episode": 13,
+        "utc": "2026-12-26T15:00:00Z"
       },
       "release_name": "Black Clover"
     },
@@ -330,8 +331,7 @@
       "mal_id": 63801,
       "uploader": "Erai-raws",
       "nyaa_query": "Erai-raws Ranma 3rd Season 1080p AVC",
-      "total_episodes": null,
-      "horizon": 14,
+      "total_episodes": 12,
       "window": "17:00-17:25",
       "duration_minutes": 25,
       "note": "Netflix. Erai-raws usually posts 17:05-19:00 UTC; episode 4 came late, at 21:36.",
@@ -346,7 +346,8 @@
         "8": "2026-11-21T17:10:19Z",
         "9": "2026-11-28T17:03:14Z",
         "10": "2026-12-05T17:03:30Z",
-        "11": "2026-12-12T17:22:33Z"
+        "11": "2026-12-12T17:22:33Z",
+        "12": "2026-12-19T17:05:57Z"
       },
       "slot": {
         "episode": 12,
