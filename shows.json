@@ -505,16 +505,15 @@
       "mal_id": 56732,
       "uploader": "SubsPlease",
       "nyaa_query": "[SubsPlease] Sekai Saikou no Ansatsusha S2 1080p",
-      "pending": true,
-      "pending_note": "MAL: January 2027, day and streaming service not announced. SubsPlease carried season 1 in 2021 (Crunchyroll, Wednesdays 19:30 UAE time). Release name is a guess ('S2'); confirm when episode 1 posts. If it is not on SubsPlease, list the other uploaders for Ali.",
       "total_episodes": 12,
-      "window": "15:30-15:35",
-      "duration_minutes": 5,
+      "window": "13:30-15:30",
+      "duration_minutes": 120,
       "released": {},
       "slot": {
         "episode": 1,
-        "utc": "2027-01-06T15:30:00Z"
-      }
+        "utc": "2027-01-13T13:30:00Z"
+      },
+      "note": "Premieres Wed 13 Jan 2027, Wednesdays 22:30 JST (MAL). SubsPlease carried season 1; release name 'S2' is a guess, confirm when episode 1 posts. If it is not on SubsPlease, list the other uploaders for Ali."
     },
     {
       "title": "The One Piece",
@@ -543,8 +542,7 @@
       "uploader": "SubsPlease",
       "nyaa_query": "[SubsPlease] One-Punch Man S3 1080p",
       "file_offset": 12,
-      "total_episodes": null,
-      "horizon": 13,
+      "total_episodes": 13,
       "window": "14:00-16:00",
       "duration_minutes": 120,
       "released": {},
@@ -648,8 +646,6 @@
       "download_only": true,
       "uploader": "SubsPlease",
       "nyaa_query": "[SubsPlease] MARRIAGETOXIN 1080p",
-      "pending": true,
-      "pending_note": "Download only (Ali, 13 Nov; he hasn't seen Season 1). MAL: January 2027, Tuesdays 23:00 JST, day not announced. SubsPlease carried Season 1 as 'MARRIAGETOXIN - 01..13'; Season 2 may continue that numbering (file_offset 13) or restart. Confirm on episode 1. Slot is a placeholder on the first Tuesday.",
       "total_episodes": null,
       "horizon": 12,
       "window": "14:00-16:00",
@@ -658,7 +654,8 @@
       "slot": {
         "episode": 1,
         "utc": "2027-01-05T14:00:00Z"
-      }
+      },
+      "note": "Download only (Ali, 13 Nov; he hasn't seen Season 1). Premieres Tue 5 Jan 2027, Tuesdays 23:00 JST (MAL). SubsPlease carried Season 1 as 'MARRIAGETOXIN - 01..13'; Season 2 may continue that numbering (file_offset 13) or restart. Confirm on episode 1."
     }
   ]
 }
