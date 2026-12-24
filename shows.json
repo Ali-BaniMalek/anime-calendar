@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -305,8 +305,8 @@
       "uploader": "Erai-raws",
       "nyaa_query": "Erai-raws Koori no Jouheki 2nd Season 1080p AVC",
       "total_episodes": 13,
-      "window": "15:40-16:00",
-      "duration_minutes": 20,
+      "window": "15:30-16:00",
+      "duration_minutes": 30,
       "note": "Netflix. Erai-raws usually posts 15:40-17:45 UTC; episode 4 came late, at 20:48.",
       "released": {
         "1": "2026-10-02T01:40:20Z",
@@ -320,7 +320,8 @@
         "9": "2026-11-26T15:48:45Z",
         "10": "2026-12-03T15:54:00Z",
         "11": "2026-12-10T15:43:43Z",
-        "12": "2026-12-17T15:59:51Z"
+        "12": "2026-12-17T15:59:51Z",
+        "13": "2026-12-24T15:32:52Z"
       },
       "slot": {
         "episode": 13,
