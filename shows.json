@@ -3,7 +3,7 @@
   "calendar_name": "Anime Releases",
   "display_tz": "Asia/Dubai",
   "display_tz_label": "UAE time",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "shows": [
     {
       "title": "Kusuriya no Hitorigoto - Season 3",
@@ -396,8 +396,8 @@
       "uploader": "SubsPlease",
       "nyaa_query": "[SubsPlease] Hotaru no Yomeiri 1080p",
       "total_episodes": 12,
-      "window": "16:00-16:05",
-      "duration_minutes": 5,
+      "window": "16:00-16:15",
+      "duration_minutes": 15,
       "released": {
         "1": "2026-10-09T16:03:47Z",
         "2": "2026-10-16T16:03:48Z",
@@ -409,7 +409,8 @@
         "8": "2026-11-27T16:02:03Z",
         "9": "2026-12-04T16:02:32Z",
         "10": "2026-12-11T16:02:10Z",
-        "11": "2026-12-18T16:02:00Z"
+        "11": "2026-12-18T16:02:00Z",
+        "12": "2026-12-25T16:13:04Z"
       },
       "slot": {
         "episode": 12,
